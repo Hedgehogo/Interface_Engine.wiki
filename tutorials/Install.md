@@ -1,19 +1,19 @@
 # Установка
-Перед установкой **Interface_Engine** вам необходимо [подключить](https://www.sfml-dev.org/tutorials/2.5/#getting-started) **SFML**
+Перед установкой **Interface_Engine** вам необходимо [подключить](https://www.sfml-dev.org/tutorials/2.5/#getting-started) **SFML**.
 ## CMake
-Для установки библиотеки вам необходимо скачать репозиторий и прописать данные строки в `CMakeLists.txt`
-1. для начала пропишите путь к репозиторию в переменную `IE_DIR` с помощью
+Для установки библиотеки вам необходимо скачать репозиторий и прописать данные строки в `CMakeLists.txt`.
+1. для начала пропишите путь к репозиторию в переменную `IE_DIR` с помощью.
 ```cmake
 set(IE_DIR путь к Interface_Engine)
 ```
-2. далее перед `add_executable()` надо написать
+2. далее перед `add_executable()` надо написать:
 ```cmake
 include_directories(${IE_DIR}/lib)
 
 # для дебаг сборок можно использовать cmake-build-debug
 link_directories(${IE_DIR}/cmake-build-release)
 ```
-3. а после `add_executable()` пропишите
+3. а после `add_executable()` пропишите:
 ```cmake
 target_link_libraries(${PROJECT_NAME} PUBLIC Interface_Engine sfml-graphics sfml-system)
 ```
@@ -43,29 +43,26 @@ target_link_libraries(${PROJECT_NAME} PUBLIC Interface_Engine sfml-graphics sfml
 ```
 
 # Проверка работоспособности
-В ваш `main.cpp` пропишите 
+В ваш `main.cpp` пропишите:
 ```c++
-#include <UI.h>
-
-int main(){
+#include "UI.h"
+int main() {
     sf::RenderWindow window(sf::VideoMode(400, 200), "IE works!");
     sf::View view(sf::Vector2f(0, 0), static_cast<sf::Vector2f>(window.getSize()));
-    
+
     ui::Interface interface {
         new ui::Capsule{sf::Color::Green},
         new ui::InteractionStack {
             std::vector<ui::IInteraction *> {
                 ui::MouseLambdaInteraction::debug.copy()
             }
-        },
-        window
+        }
     };
-    
-    interface.init();
-    
+
+    interface.init(window);
+
     while(window.isOpen()) {
         sf::Event event{};
-        int wheel = 0;
         while(window.pollEvent(event)) {
             if(event.type == sf::Event::Closed) {
                 window.close();
@@ -82,13 +79,14 @@ int main(){
                 interface.setSize(windowSize);
             }
             if(event.type == sf::Event::MouseWheelMoved) {
-                wheel = event.mouseWheel.delta;
+                sf::Wheel::value = event.mouseWheel.delta;
             }
         }
         window.clear();
-        interface.update(wheel);
+        interface.update(static_cast<sf::Vector2f>(sf::Mouse::getPosition(window)), window.getSystemHandle());
         interface.draw();
         window.display();
     }
 }
+
 ```
