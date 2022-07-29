@@ -17,5 +17,7 @@ Interface(IScalable *object, InteractionStack *interactionStack);
 `ui::Interface` имеет уникальную функцию `update(sf::Vector2f mousePosition, bool active)`, в которую необходимо передать позицию мыши (относительно `sf::RenderTarget &renderTarget`, переданного в `init(sf::RenderTarget &renderTarget)`) и активность окна.
 
 ## Наследование
-#### Родитель
-[`ui::IScalable`](https://github.com/Hedgehogo/Interface_Engine/wiki/IScalable)
+#### Родители
+* [`ui::IScalable`](https://github.com/Hedgehogo/Interface_Engine/wiki/IScalable)
+* `ui::IUpdatable`
+* `ui::IDrawable`
