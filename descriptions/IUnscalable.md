@@ -6,4 +6,4 @@
 1. `ui::Interactive`
 2. [`ui::IScalable`](https://github.com/Hedgehogo/Interface_Engine/wiki/IScalable)
 #### Родитель
-`ui::IObject`
+[`ui::IUnscalable`](https://github.com/Hedgehogo/Interface_Engine/wiki/IUnscalable)
