@@ -7,9 +7,9 @@
   - [Class Inheritance Diagram](https://github.com/Hedgehogo/Interface_Engine/wiki/Class-Inheritance-Diagram)
 * Descriptions
   - [IDrawable](https://github.com/Hedgehogo/Interface_Engine/wiki/IDrawable)
-    - DrawManager
+    - [DrawManager](https://github.com/Hedgehogo/Interface_Engine/wiki/DrawManager)
   - [IUpdatable](https://github.com/Hedgehogo/Interface_Engine/wiki/IUpdatable)
-    - UpdateManager
+    - [UpdateManager](https://github.com/Hedgehogo/Interface_Engine/wiki/UpdateManager)
   - [Objects](https://github.com/Hedgehogo/Interface_Engine/wiki/Objects)
   - [InteractionStack](https://github.com/Hedgehogo/Interface_Engine/wiki/InteractionStack)
 
@@ -22,8 +22,8 @@
   - [Диаграмма Наследования Классов](https://github.com/Hedgehogo/Interface_Engine/wiki/Диаграмма-Наследования-Классов)
 * Описания
   - [IDrawable](https://github.com/Hedgehogo/Interface_Engine/wiki/IDrawable-ru)
-    - DrawManager
+    - [DrawManager](https://github.com/Hedgehogo/Interface_Engine/wiki/DrawManager-ru)
   - [IUpdatable](https://github.com/Hedgehogo/Interface_Engine/wiki/IUpdatable-ru)
-    - UpdateManager
+    - [UpdateManager](https://github.com/Hedgehogo/Interface_Engine/wiki/UpdateManager-ru)
   - [Объекты](https://github.com/Hedgehogo/Interface_Engine/wiki/Объекты)
   - [InteractionStack](https://github.com/Hedgehogo/Interface_Engine/wiki/InteractionStack-ru)

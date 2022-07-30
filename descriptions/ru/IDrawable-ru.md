@@ -1,5 +1,5 @@
 ## Описание
-`ui::IDrawable` обязует реализовать функцию `draw()`. В большинстве случаев его наследники передают себя в `ui::DrawManager` чтобы он вызывал функцию `draw()` каждый кадр.
+`ui::IDrawable` обязует реализовать функцию `draw()`. В большинстве случаев его наследники передают себя в [`ui::DrawManager`](https://github.com/Hedgehogo/Interface_Engine/wiki/DrawManager-ru) чтобы он вызывал функцию `draw()` каждый кадр.
 ## Наследование
 #### Дети
 * `ui::BaseSlider`
