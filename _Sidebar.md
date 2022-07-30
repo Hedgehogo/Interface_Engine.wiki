@@ -30,7 +30,7 @@
   - [InteractionStack](https://github.com/Hedgehogo/Interface_Engine/wiki/eng-InteractionStack)
 
 ### RU
-* [Главная](https://github.com/Hedgehogo/Interface_Engine/wiki)
+* [Главная](https://github.com/Hedgehogo/Interface_Engine/wiki/ru-Home)
 * Туториалы
     - [Установка](https://github.com/Hedgehogo/Interface_Engine/wiki/ru-Install)
     - [Использование](https://github.com/Hedgehogo/Interface_Engine/wiki/ru-Using)

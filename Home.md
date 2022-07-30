@@ -1,6 +1,6 @@
-# Введение
-Проект **Interface_Engine** создан для простого написания масштабируемого интерфейса игр и программ на С++. При этом он даёт возможность:
-* Автоматически вычислить минимальный размер при котором интерфейс отображается корректно.
-* Автоматически вычислять идеальный размер для отображения вашего интерфейса.
+# Introduction
+The **Interface_Engine** project was created to easily write a scalable interface for games and programs in C++. At the same time it allows you to:
+* Automatically calculate the minimum size at which the interface is displayed correctly.
+* Automatically calculate the ideal size for displaying your interface.
 
-Перед изучением и использованием этой библиотеке советуем ознакомиться с основами **SFML**.
+Before studying and using this library, we advise you to familiarize yourself with the basics of **SFML**.
