@@ -19,5 +19,5 @@ Interface(IScalable *object, InteractionStack *interactionStack);
 ## Наследование
 #### Родители
 * [`ui::IScalable`](https://github.com/Hedgehogo/Interface_Engine/wiki/IScalable)
-* `ui::IUpdatable`
-* `ui::IDrawable`
+* [`ui::IUpdatable`](https://github.com/Hedgehogo/Interface_Engine/wiki/IUpdatable)
+* [`ui::IDrawable`](https://github.com/Hedgehogo/Interface_Engine/wiki/IDrawable)
