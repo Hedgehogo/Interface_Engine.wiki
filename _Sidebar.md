@@ -4,12 +4,53 @@
     - [Install](https://github.com/Hedgehogo/Interface_Engine/wiki/Install)
     - [Using](https://github.com/Hedgehogo/Interface_Engine/wiki/Using)
 * Descriptions
-  - IObject
-      - [Interface](https://github.com/Hedgehogo/Interface_Engine/wiki/Interface)
-      - [IScalable](https://github.com/Hedgehogo/Interface_Engine/wiki/IScalable)
-      - [IUnscalable](https://github.com/Hedgehogo/Interface_Engine/wiki/IUnscalable)
-  - [InteractionStack](https://github.com/Hedgehogo/Interface_Engine/wiki/InteractionStack)
   - [IDrawable](https://github.com/Hedgehogo/Interface_Engine/wiki/IDrawable)
   - [IUpdatable](https://github.com/Hedgehogo/Interface_Engine/wiki/IUpdatable)
+  - [IObject](https://github.com/Hedgehogo/Interface_Engine/wiki/IObject/IObject)
+    - [IUnscalable](https://github.com/Hedgehogo/Interface_Engine/wiki/IObject/IUnscalable)
+      - [IScalable](https://github.com/Hedgehogo/Interface_Engine/wiki/IObject/IUnscalable/IScalable)
+        - [Interface](https://github.com/Hedgehogo/Interface_Engine/wiki/IObject/IUnscalable/IScalable/Interface)
+        - OnlyDrawable
+          - FullColor
+          - RoundedRectangle
+          - Capsule
+          - Caption
+          - Sprite
+          - Bar
+          - Empty
+        - Layer
+          - LayerWithBackground
+          - LayerWithAlternativeObject
+          - LayerWithBorder
+          - LayerWithBorderHorizontal
+          - LayerWithBorderVertical
+          - LayerWithConstBorder
+          - LayerWithConstRatio
+          - LayerWithConstCenter
+          - LayerWithConstBezel
+          - LayerWIthMovableBorder
+          - LayerWithRenderTexture
+          - LayerWithPanel
+          - DebugLayer
+        - Interactive
+          - Interactive_Simple
+            - Button
+              - ButtonWithIndex
+              - ButtonWithPanel
+            - BaseSlider
+              - Slider
+              - ConstSlider
+            - Switch
+      - Interactive
+        - Text
+    - Layout
+      - LayoutWithBackground
+      - LayoutWithObject
+      - LayoutWithTwoObjects
+      - LayoutWithObjectsArray
+    - BasePanel
+      - Panel
+      - ConstPanel
+  - [InteractionStack](https://github.com/Hedgehogo/Interface_Engine/wiki/InteractionStack)
 * Useful content
   - [Class Inheritance Diagram](https://github.com/Hedgehogo/Interface_Engine/wiki/Class%20Inheritance%20Diagram)
