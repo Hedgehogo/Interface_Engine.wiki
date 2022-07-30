@@ -1,4 +1,4 @@
-#### В [Using](https://github.com/Hedgehogo/Interface_Engine/wiki/Using) при разборе `main.cpp` мы столкнулись с `ui::Interface` здесь хотелось бы подробно разобрать его использование.
+#### В [Using](https://github.com/Hedgehogo/Interface_Engine/wiki/ru-Using) при разборе `main.cpp` мы столкнулись с `ui::Interface` здесь хотелось бы подробно разобрать его использование.
 
 ## Описание 
 Класс `ui::Interface` создан, чтобы хранить различные менеджеры. Что даёт возможность использовать его как основу интерфейса или для создания обособленного пространства внутри интерфейса.
@@ -7,8 +7,8 @@
 ```c++
 Interface(IScalable *object, InteractionStack *interactionStack);
 ```
-1. Первым аргументом передаётся масштабируемый объект интерфейса (сам `ui::Interface` также является [`ui::IScalable`](https://github.com/Hedgehogo/Interface_Engine/wiki/IScalable)).
-2. Вторым аргументом передаётся [`ui::InteractionStack`](https://github.com/Hedgehogo/Interface_Engine/wiki/InteractionStack), призванный обеспечивать взаимодействие нескольких объектов.
+1. Первым аргументом передаётся масштабируемый объект интерфейса (сам `ui::Interface` также является [`ui::IScalable`](https://github.com/Hedgehogo/Interface_Engine/wiki/ru-IScalable)).
+2. Вторым аргументом передаётся [`ui::InteractionStack`](https://github.com/Hedgehogo/Interface_Engine/wiki/ru-InteractionStack), призванный обеспечивать взаимодействие нескольких объектов.
 
 ## Init
 `ui::Interface` имеет уникальную функцию `init(sf::RenderTarget &renderTarget)`, в которую необходимо передать куда будет отрисовываться интерфейс.
@@ -18,6 +18,6 @@ Interface(IScalable *object, InteractionStack *interactionStack);
 
 ## Наследование
 #### Родители
-* [`ui::IScalable`](https://github.com/Hedgehogo/Interface_Engine/wiki/IScalable)
-* [`ui::IUpdatable`](https://github.com/Hedgehogo/Interface_Engine/wiki/IUpdatable)
-* [`ui::IDrawable`](https://github.com/Hedgehogo/Interface_Engine/wiki/IDrawable)
+* [`ui::IScalable`](https://github.com/Hedgehogo/Interface_Engine/wiki/ru-IScalable)
+* [`ui::IUpdatable`](https://github.com/Hedgehogo/Interface_Engine/wiki/ru-IUpdatable)
+* [`ui::IDrawable`](https://github.com/Hedgehogo/Interface_Engine/wiki/ru-IDrawable)

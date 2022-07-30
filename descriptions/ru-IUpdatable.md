@@ -5,4 +5,4 @@
 * `ui::BasePanel`
 * `ui::Text`
 * `ui::Interactive_Simple`
-* [`ui::Interface`](https://github.com/Hedgehogo/Interface_Engine/wiki/Interface)
+* [`ui::Interface`](https://github.com/Hedgehogo/Interface_Engine/wiki/ru-Interface)

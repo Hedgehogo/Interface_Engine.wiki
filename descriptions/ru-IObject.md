@@ -23,5 +23,5 @@
 
 ## Наследование
 #### Дети:
-1. [`ui::Unscalable`](https://github.com/Hedgehogo/Interface_Engine/wiki/IUnscalable)
+1. [`ui::Unscalable`](https://github.com/Hedgehogo/Interface_Engine/wiki/ru-IUnscalable)
 2. `ui::Layout`
