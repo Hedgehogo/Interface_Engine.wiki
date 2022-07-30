@@ -4,6 +4,6 @@
 ## Наследование
 #### Дети
 1. `ui::Interactive`
-2. [`ui::IScalable`](https://github.com/Hedgehogo/Interface_Engine/wiki/IScalable)
+2. [`ui::IScalable`](https://github.com/Hedgehogo/Interface_Engine/wiki/IObject/IUncalable/IScalable)
 #### Родитель
-[`ui::IUnscalable`](https://github.com/Hedgehogo/Interface_Engine/wiki/IUnscalable)
+[`ui::IObject`](https://github.com/Hedgehogo/Interface_Engine/wiki/IObject/IObject)

@@ -5,7 +5,9 @@
     - [Using](https://github.com/Hedgehogo/Interface_Engine/wiki/Using)
 * Descriptions
   - [IDrawable](https://github.com/Hedgehogo/Interface_Engine/wiki/IDrawable)
+    - DrawManager
   - [IUpdatable](https://github.com/Hedgehogo/Interface_Engine/wiki/IUpdatable)
+    - UpdateManager
   - [IObject](https://github.com/Hedgehogo/Interface_Engine/wiki/IObject/IObject)
     - [IUnscalable](https://github.com/Hedgehogo/Interface_Engine/wiki/IObject/IUnscalable)
       - [IScalable](https://github.com/Hedgehogo/Interface_Engine/wiki/IObject/IUnscalable/IScalable)
