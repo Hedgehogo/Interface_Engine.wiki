@@ -3,6 +3,8 @@
 * Tutorials
     - [Install](https://github.com/Hedgehogo/Interface_Engine/wiki/Install)
     - [Using](https://github.com/Hedgehogo/Interface_Engine/wiki/Using)
+* Useful content
+  - [Class Inheritance Diagram](https://github.com/Hedgehogo/Interface_Engine/wiki/Class%20Inheritance%20Diagram)
 * Descriptions
   - [IDrawable](https://github.com/Hedgehogo/Interface_Engine/wiki/IDrawable)
     - DrawManager
@@ -12,37 +14,9 @@
     - [IUnscalable](https://github.com/Hedgehogo/Interface_Engine/wiki/IUnscalable)
       - [IScalable](https://github.com/Hedgehogo/Interface_Engine/wiki/IScalable)
         - [Interface](https://github.com/Hedgehogo/Interface_Engine/wiki/Interface)
-        - OnlyDrawable
-          - FullColor
-          - RoundedRectangle
-          - Capsule
-          - Caption
-          - Sprite
-          - Bar
-          - Empty
-        - Layer
-          - LayerWithBackground
-          - LayerWithAlternativeObject
-          - LayerWithBorder
-          - LayerWithBorderHorizontal
-          - LayerWithBorderVertical
-          - LayerWithConstBorder
-          - LayerWithConstRatio
-          - LayerWithConstCenter
-          - LayerWithConstBezel
-          - LayerWIthMovableBorder
-          - LayerWithRenderTexture
-          - LayerWithPanel
-          - DebugLayer
-        - Interactive
-          - Interactive_Simple
-            - Button
-              - ButtonWithIndex
-              - ButtonWithPanel
-            - BaseSlider
-              - Slider
-              - ConstSlider
-            - Switch
+        - [Only Drawables](https://github.com/Hedgehogo/Interface_Engine/wiki/IScalable-OnlyDrawable)
+        - [Layers](https://github.com/Hedgehogo/Interface_Engine/wiki/IScalable-Layer)
+        - [Interactive](https://github.com/Hedgehogo/Interface_Engine/wiki/IScalable-Interactive)
       - Interactive
         - Text
     - Layout
@@ -54,5 +28,3 @@
       - Panel
       - ConstPanel
   - [InteractionStack](https://github.com/Hedgehogo/Interface_Engine/wiki/InteractionStack)
-* Useful content
-  - [Class Inheritance Diagram](https://github.com/Hedgehogo/Interface_Engine/wiki/Class%20Inheritance%20Diagram)
