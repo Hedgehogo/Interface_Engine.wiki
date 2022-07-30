@@ -8,10 +8,10 @@
     - DrawManager
   - [IUpdatable](https://github.com/Hedgehogo/Interface_Engine/wiki/IUpdatable)
     - UpdateManager
-  - [IObject](https://github.com/Hedgehogo/Interface_Engine/wiki/IObject/IObject)
-    - [IUnscalable](https://github.com/Hedgehogo/Interface_Engine/wiki/IObject/IUnscalable)
-      - [IScalable](https://github.com/Hedgehogo/Interface_Engine/wiki/IObject/IUnscalable/IScalable)
-        - [Interface](https://github.com/Hedgehogo/Interface_Engine/wiki/IObject/IUnscalable/IScalable/Interface)
+  - [IObject](https://github.com/Hedgehogo/Interface_Engine/wiki/IObject)
+    - [IUnscalable](https://github.com/Hedgehogo/Interface_Engine/wiki/IUnscalable)
+      - [IScalable](https://github.com/Hedgehogo/Interface_Engine/wiki/IScalable)
+        - [Interface](https://github.com/Hedgehogo/Interface_Engine/wiki/Interface)
         - OnlyDrawable
           - FullColor
           - RoundedRectangle
