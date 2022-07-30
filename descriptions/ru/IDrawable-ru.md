@@ -10,4 +10,4 @@
 * `ui::OnlyDrawable`
 * `ui::Text`
 * `ui::DebugLayer`
-* [`ui::Interface`](https://github.com/Hedgehogo/Interface_Engine/wiki/ru-Interface)
+* [`ui::Interface`](https://github.com/Hedgehogo/Interface_Engine/wiki/Interface-ru)
