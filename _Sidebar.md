@@ -28,7 +28,7 @@
       - Panel
       - ConstPanel
   - [InteractionStack](https://github.com/Hedgehogo/Interface_Engine/wiki/eng-InteractionStack)
-  - 
+
 ### RU
 * [Главная](https://github.com/Hedgehogo/Interface_Engine/wiki)
 * Туториалы
