@@ -1,9 +1,10 @@
 ### RU
-- OnlyDrawable
-  - FullColor
-  - RoundedRectangle
-  - Capsule
+- Uninteractive
+  - OnlyDrawable
+    - FullColor
+    - RoundedRectangle
+    - Capsule
+    - Sprite
+    - Empty
   - Caption
-  - Sprite
   - Bar
-  - Empty
