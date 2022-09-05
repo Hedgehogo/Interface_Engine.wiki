@@ -3,6 +3,7 @@
 * Tutorials
   - [Install](https://github.com/Hedgehogo/Interface_Engine/wiki/Install)
   - [Using](https://github.com/Hedgehogo/Interface_Engine/wiki/Using)
+  - [Using with YAML](https://github.com/Hedgehogo/Interface_Engine/wiki/Using-with-YAML)
 * Useful content
   - [Class Inheritance Diagram](https://github.com/Hedgehogo/Interface_Engine/wiki/Class-Inheritance-Diagram)
 * Descriptions
@@ -16,8 +17,9 @@
 ### RU
 * [Главная](https://github.com/Hedgehogo/Interface_Engine/wiki/Главная)
 * Туториалы
-    - [Установка](https://github.com/Hedgehogo/Interface_Engine/wiki/Установка)
-    - [Использование](https://github.com/Hedgehogo/Interface_Engine/wiki/Использование)
+  - [Установка](https://github.com/Hedgehogo/Interface_Engine/wiki/Установка)
+  - [Использование](https://github.com/Hedgehogo/Interface_Engine/wiki/Использование)
+  - [Использование с YAML](https://github.com/Hedgehogo/Interface_Engine/wiki/Использование-с-YAML)
 * Полезные материалы
   - [Диаграмма Наследования Классов](https://github.com/Hedgehogo/Interface_Engine/wiki/Диаграмма-Наследования-Классов)
 * Описания
