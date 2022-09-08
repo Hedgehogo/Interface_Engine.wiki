@@ -5,3 +5,8 @@
 ```c++
 ui::loadFromYaml<IScalable>("../test.yaml")
 ```
+Пример рабочего файла YAML для такого вызова: 
+```yaml
+type: Capsule
+color: green
+```
