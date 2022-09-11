@@ -22,7 +22,7 @@
   - [Установка](https://github.com/Hedgehogo/Interface_Engine/wiki/Установка)
   - [Использование](https://github.com/Hedgehogo/Interface_Engine/wiki/Использование)
   <details>
-  <summary><link="https://github.com/Hedgehogo/Interface_Engine/wiki/Использование-с-YAML">Использование с YAML</a></summary>
+  <summary><link="https://github.com/Hedgehogo/Interface_Engine/wiki/Использование-с-YAML">Использование с YAML</link></summary>
 
     - [Введение](https://github.com/Hedgehogo/Interface_Engine/wiki/Использование-с-YAML)
     - [Цвета]()
