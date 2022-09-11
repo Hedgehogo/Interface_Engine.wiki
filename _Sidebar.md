@@ -23,7 +23,6 @@
   - [Использование](https://github.com/Hedgehogo/Interface_Engine/wiki/Использование)
   <details>
   <summary><span><a ref="https://github.com/Hedgehogo/Interface_Engine/wiki/Использование-с-YAML">Использование с YAML</a></span></summary>
-
     - [Введение](https://github.com/Hedgehogo/Interface_Engine/wiki/Использование-с-YAML)
     - [Цвета]()
     - [Вектора]()
@@ -31,6 +30,7 @@
     - [Кнопки клавиатуры и мыши]()
     - [Углы, стороны, расположения и раслоположения]()
     - [Связанные переменные]()
+
   </details>
 * Полезные материалы
   - [Диаграмма Наследования Классов](https://github.com/Hedgehogo/Interface_Engine/wiki/Диаграмма-Наследования-Классов)
