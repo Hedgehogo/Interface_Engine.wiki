@@ -1,8 +1,8 @@
-Помимо уже встроенной в YAML загрузки булевых значений, унас поддерживается также еще один способ их загрузки, он похож на enum с двумя значениями:
+Besides loading boolean values already built into YAML, we also support another way of loading them, it is similar to enum with two values:
 ```yaml
 state: active
 ```
-Это пример из Switch, в С++ у него нет переменной state, но есть булева переменная startActive, в c++ ее загрузка выглядит так:
+This is an example from Switch, in C++ it doesn't have a variable state, but it has a boolean variable startActive, in c++ its load looks like this:
 ```c++
 startActive = createBoolFromYaml(node["state"], "active", "inactive");
 ```
