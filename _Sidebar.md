@@ -24,6 +24,7 @@
   - 
     <details>
     <summary><span><a ref="https://github.com/Hedgehogo/Interface_Engine/wiki/Использование-с-YAML">Использование с YAML</a></span></summary>
+
     - [Введение](https://github.com/Hedgehogo/Interface_Engine/wiki/Использование-с-YAML)
     - [Цвета]()
     - [Вектора]()
