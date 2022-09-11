@@ -1,4 +1,6 @@
-### ENG
+<details open>
+<summary><h3>ENG</h3></summary>
+
 * [Home](https://github.com/Hedgehogo/Interface_Engine/wiki)
 * Tutorials
   - [Install](https://github.com/Hedgehogo/Interface_Engine/wiki/Install)
@@ -16,19 +18,24 @@
   - [Objects](https://github.com/Hedgehogo/Interface_Engine/wiki/Objects)
   - [InteractionStack](https://github.com/Hedgehogo/Interface_Engine/wiki/InteractionStack)
 
-### RU
+</details>
+<details>
+<summary><h3>RU</h3></summary>
+
 * [Главная](https://github.com/Hedgehogo/Interface_Engine/wiki/Главная)
 * Туториалы
   - [Установка](https://github.com/Hedgehogo/Interface_Engine/wiki/Установка)
   - [Использование](https://github.com/Hedgehogo/Interface_Engine/wiki/Использование)
   - <details>
     <summary><a href="https://github.com/Hedgehogo/Interface_Engine/wiki/Использование-с-YAML">Использование с YAML</a></summary>
-    - [Цвета]()
-    - [Вектора]()
-    - [Бинарные]()
-    - [Кнопки клавиатуры и мыши]()
-    - [Углы, стороны, расположения и раслоположения]()
-    - [Связанные переменные]()
+      <ul>
+        <li><a href="">Цвета</a></li>
+        <li><a href="">Вектора</a></li>
+        <li><a href="">Бинарные</a></li>
+        <li><a href="">Кнопки клавиатуры и мыши</a></li>
+        <li><a href="">Углы, стороны, расположения и раслоположения</a></li>
+        <li><a href="">Связанные переменные</a></li>
+      </ul>
     </details>
 * Полезные материалы
   - [Диаграмма Наследования Классов](https://github.com/Hedgehogo/Interface_Engine/wiki/Диаграмма-Наследования-Классов)
@@ -39,3 +46,5 @@
     - [UpdateManager](https://github.com/Hedgehogo/Interface_Engine/wiki/UpdateManager-ru)
   - [Объекты](https://github.com/Hedgehogo/Interface_Engine/wiki/Объекты)
   - [InteractionStack](https://github.com/Hedgehogo/Interface_Engine/wiki/InteractionStack-ru)
+
+</details>
