@@ -41,7 +41,7 @@
         <li><a href="https://github.com/Hedgehogo/Interface_Engine/wiki/YAML-Вектора">Вектора</a></li>
         <li><a href="https://github.com/Hedgehogo/Interface_Engine/wiki/YAML-Бинарные">Бинарные</a></li>
         <li><a href="https://github.com/Hedgehogo/Interface_Engine/wiki/YAML-Кнопки-клавиатуры-и-мыши">Кнопки клавиатуры и мыши</a></li>
-        <li><a href="https://github.com/Hedgehogo/Interface_Engine/wiki/YAML-Углы,-стороны-и-раслоположения">Углы, стороны и раслоположения</a></li>
+        <li><a href="https://github.com/Hedgehogo/Interface_Engine/wiki/YAML-Углы,-стороны-и-расположения">Углы, стороны и раслоположения</a></li>
         <li><a href="https://github.com/Hedgehogo/Interface_Engine/wiki/YAML-Связанные-переменные">Связанные переменные</a></li>
       </ul>
     </details>
