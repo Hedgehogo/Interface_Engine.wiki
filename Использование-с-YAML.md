@@ -12,9 +12,9 @@ color: green
 ```
 Почти все типы данных библиотеки поддерживают загрузку из YAML, кроме тех, что запрашивают лямбда-выражения и еще нескольких классов, которым эта возможность просто не нужна.
 Но есть несколько базовых типов, которые мы здесь упомянем:
-- Цвета (sf::Color)
-- Вектора (sf::Vector2<T>)
-- Бинарные (bool)
-- Кнопки клавиатуры и мыши (sf::Mouse::Button, sf::Keyboard::Key, ui::Key)
-- Углы(ui::Corner), стороны(ui::Side), расположения(ui::Location) и раслоположения2(ui::Location2)
-- Связанные переменные
+- [Цвета (sf::Color)](https://github.com/Hedgehogo/Interface_Engine/wiki/YAML-Цвета)
+- [Вектора (sf::Vector2<T>)](https://github.com/Hedgehogo/Interface_Engine/wiki/YAML-Вектора)
+- [Бинарные (bool)](https://github.com/Hedgehogo/Interface_Engine/wiki/YAML-Бинарные)
+- [Кнопки клавиатуры и мыши (sf::Mouse::Button, sf::Keyboard::Key, ui::Key)](https://github.com/Hedgehogo/Interface_Engine/wiki/YAML-Кнопки-клавиатуры-и-мыши)
+- [Углы (ui::Corner), стороны (ui::Side), расположения (ui::Location) и расположения2 (ui::Location2)](https://github.com/Hedgehogo/Interface_Engine/wiki/YAML-Углы,-стороны-и-расположения)
+- [Связанные переменные](https://github.com/Hedgehogo/Interface_Engine/wiki/YAML-Связанные-переменные)
