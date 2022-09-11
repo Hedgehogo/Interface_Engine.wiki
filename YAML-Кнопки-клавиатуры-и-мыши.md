@@ -256,7 +256,7 @@
   ```yaml
   key: mouse-left #левая кнопка мыши
   #или
-  key: mouse-wheel-up #прокрутка колеса мыши наверх
+  key: mouse-middle #средняя кнопка мыши (колесико)
   ```
 
   <details>
