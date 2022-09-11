@@ -21,6 +21,15 @@
 * Туториалы
   - [Установка](https://github.com/Hedgehogo/Interface_Engine/wiki/Установка)
   - [Использование](https://github.com/Hedgehogo/Interface_Engine/wiki/Использование)
+  - <details>
+      <summary>[Использование с YAML](https://github.com/Hedgehogo/Interface_Engine/wiki/Использование-с-YAML)</summary>
+    - [Цвета]()
+    - [Вектора]()
+    - [Бинарные]()
+    - [Кнопки клавиатуры и мыши]()
+    - [Углы, стороны, расположения и раслоположения2]()
+    - [Связанные переменные]()
+    </details>
   - [Использование с YAML](https://github.com/Hedgehogo/Interface_Engine/wiki/Использование-с-YAML)
 * Полезные материалы
   - [Диаграмма Наследования Классов](https://github.com/Hedgehogo/Interface_Engine/wiki/Диаграмма-Наследования-Классов)
