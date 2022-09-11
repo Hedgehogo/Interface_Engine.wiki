@@ -119,11 +119,11 @@
       <li>"semi-colon"   - \deprecated Использовать вместо запятой точку с запятой</li>
       <li>"mouse-left"      - Левая кнопка мыши</li>
       <li>"mouse-right"     - Правая кнопка мыши</li>
-      <li>"mouse-middle"    - Средняя (колесная) кнопка мыши</li>
+      <li>"mouse-middle"    - Средняя кнопка мыши (колесико)</li>
       <li>"mouse-x-button1" - Первая дополнительная кнопка мыши</li>
       <li>"mouse-x-button2" - Вторая дополнительная кнопка мыши</li>
-      <li>"mouse-wheel-up"    - Прокрутка колеса мыши вверх</li>
-      <li>"mouse-wheel-down"  - Прокрутка колеса мыши вниз</li>
+      <li>"mouse-wheel-up"    - Прокрутка колесико мыши вверх</li>
+      <li>"mouse-wheel-down"  - Прокрутка колесико мыши вниз</li>
       <li>"mouse-wheel-left"  - Прокрутка колесика мыши влево</li>
       <li>"mouse-wheel-right" - Прокрутка колесика мыши вправо</li>
     </ul>
@@ -264,11 +264,11 @@
     <ul>
       <li>"mouse-left"      - Левая кнопка мыши</li>
       <li>"mouse-right"     - Правая кнопка мыши</li>
-      <li>"mouse-middle"    - Средняя (колесная) кнопка мыши</li>
+      <li>"mouse-middle"    - Средняя кнопка мыши (колесико)</li>
       <li>"mouse-x-button1" - Первая дополнительная кнопка мыши</li>
       <li>"mouse-x-button2" - Вторая дополнительная кнопка мыши</li>
-      <li>"mouse-wheel-up"    - Прокрутка колеса мыши вверх</li>
-      <li>"mouse-wheel-down"  - Прокрутка колеса мыши вниз</li>
+      <li>"mouse-wheel-up"    - Прокрутка колесика мыши вверх</li>
+      <li>"mouse-wheel-down"  - Прокрутка колесика мыши вниз</li>
       <li>"mouse-wheel-left"  - Прокрутка колесика мыши влево</li>
       <li>"mouse-wheel-right" - Прокрутка колесика мыши вправо</li>
     </ul>
