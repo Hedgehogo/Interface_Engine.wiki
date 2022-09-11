@@ -20,7 +20,6 @@
     - [Colors]()
     - [Vectors]()
   - [Class Inheritance Diagram](https://github.com/Hedgehogo/Interface_Engine/wiki/Class-Inheritance-Diagram)
-
 * Descriptions
   - [IDrawable](https://github.com/Hedgehogo/Interface_Engine/wiki/IDrawable)
     - [DrawManager](https://github.com/Hedgehogo/Interface_Engine/wiki/DrawManager)
@@ -50,7 +49,6 @@
     </details>
 * Полезные материалы
   - [Диаграмма Наследования Классов](https://github.com/Hedgehogo/Interface_Engine/wiki/Диаграмма-Наследования-Классов)
-
 * Описания
   - [IDrawable](https://github.com/Hedgehogo/Interface_Engine/wiki/IDrawable-ru)
     - [DrawManager](https://github.com/Hedgehogo/Interface_Engine/wiki/DrawManager-ru)
@@ -58,5 +56,4 @@
     - [UpdateManager](https://github.com/Hedgehogo/Interface_Engine/wiki/UpdateManager-ru)
   - [Объекты](https://github.com/Hedgehogo/Interface_Engine/wiki/Объекты)
   - [InteractionStack](https://github.com/Hedgehogo/Interface_Engine/wiki/InteractionStack-ru)
-
 </details>
