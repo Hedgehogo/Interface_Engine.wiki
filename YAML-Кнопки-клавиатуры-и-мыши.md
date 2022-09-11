@@ -113,9 +113,9 @@
       <li><code>f14</code>          - Клавиша F14</li>
       <li><code>f15</code>          - Клавиша F15</li>
       <li><code>pause</code>        - Клавиша Pause</li>
-      <li><code>dash</code>         - \deprecated Использовать вместо него дефис</li>
+      <li><code>dash</code>         - \deprecated Используйте вместо него <code>hyphen</code></li>
       <li><code>back-space</code>   - \deprecated Используйте вместо него <code>backspace</code></li>
-      <li><code>back-slash</code>   - \deprecated Используйте вместо него <code>backslash</code><.</li>
+      <li><code>back-slash</code>   - \deprecated Используйте вместо него <code>backslash</code></li>
       <li><code>semi-colon</code>   - \deprecated Используйте вместо него <code>semicolon</code></li>
       <li><code>mouse-left</code>        - Левая кнопка мыши</li>
       <li><code>mouse-right</code>       - Правая кнопка мыши</li>
@@ -243,10 +243,10 @@
       <li><code>f14</code>          - Клавиша F14</li>
       <li><code>f15</code>          - Клавиша F15</li>
       <li><code>pause</code>        - Клавиша Pause</li>
-      <li><code>dash</code>         - \deprecated Использовать вместо него дефис</li>
-      <li><code>back-space</code>   - \deprecated Используйте вместо него Backspace</li>
-      <li><code>back-slash</code>   - \deprecated Используйте обратную косую черту.</li>
-      <li><code>semi-colon</code>   - \deprecated Использовать вместо запятой точку с запятой</li>
+      <li><code>dash</code>         - \deprecated Используйте вместо него <code>hyphen</code></li>
+      <li><code>back-space</code>   - \deprecated Используйте вместо него <code>backspace</code></li>
+      <li><code>back-slash</code>   - \deprecated Используйте вместо него <code>backslash</code></li>
+      <li><code>semi-colon</code>   - \deprecated Используйте вместо него <code>semicolon</code></li>
     </ul>
   </details>
 
