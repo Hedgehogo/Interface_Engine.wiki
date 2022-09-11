@@ -2,7 +2,7 @@
 ```yaml
 state: active
 ```
-Это пример из Switch, в С++ у него нет переменной state, но есть булева переменная startActive, в C++ ее загрузка выглядит так:
+Это пример из Switch, в С++ у него нет переменной `state`, но есть булева переменная `startActive`, в C++ ее загрузка выглядит так:
 ```c++
 startActive = createBoolFromYaml(node["state"], "active", "inactive");
 ```
