@@ -5,11 +5,22 @@
 * Tutorials
   - [Install](https://github.com/Hedgehogo/Interface_Engine/wiki/Install)
   - [Using](https://github.com/Hedgehogo/Interface_Engine/wiki/Using)
-  - [Using with YAML](https://github.com/Hedgehogo/Interface_Engine/wiki/Using-with-YAML)
+  - <details>
+    <summary><a href="https://github.com/Hedgehogo/Interface_Engine/wiki/Using-with-YAML">Using with YAML</a></summary>
+      <ul>
+        <li><a href="">Colors</a></li>
+        <li><a href="">Vectors</a></li>
+        <li><a href="">Booleans</a></li>
+        <li><a href="">Keyboard and mouse buttons</a></li>
+        <li><a href="">Angles, sides and locations</a></li>
+        <li><a href="">Related variables</a></li>
+      </ul>
+    </details>
 * Useful content
     - [Colors]()
     - [Vectors]()
   - [Class Inheritance Diagram](https://github.com/Hedgehogo/Interface_Engine/wiki/Class-Inheritance-Diagram)
+
 * Descriptions
   - [IDrawable](https://github.com/Hedgehogo/Interface_Engine/wiki/IDrawable)
     - [DrawManager](https://github.com/Hedgehogo/Interface_Engine/wiki/DrawManager)
@@ -33,12 +44,13 @@
         <li><a href="">Вектора</a></li>
         <li><a href="">Бинарные</a></li>
         <li><a href="">Кнопки клавиатуры и мыши</a></li>
-        <li><a href="">Углы, стороны, расположения и раслоположения</a></li>
+        <li><a href="">Углы, стороны и раслоположения</a></li>
         <li><a href="">Связанные переменные</a></li>
       </ul>
     </details>
 * Полезные материалы
   - [Диаграмма Наследования Классов](https://github.com/Hedgehogo/Interface_Engine/wiki/Диаграмма-Наследования-Классов)
+
 * Описания
   - [IDrawable](https://github.com/Hedgehogo/Interface_Engine/wiki/IDrawable-ru)
     - [DrawManager](https://github.com/Hedgehogo/Interface_Engine/wiki/DrawManager-ru)
