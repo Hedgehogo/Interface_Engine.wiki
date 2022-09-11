@@ -52,7 +52,6 @@
     - [DrawManager](https://github.com/Hedgehogo/Interface_Engine/wiki/DrawManager-ru)
   - [IUpdatable](https://github.com/Hedgehogo/Interface_Engine/wiki/IUpdatable-ru)
     - [UpdateManager](https://github.com/Hedgehogo/Interface_Engine/wiki/UpdateManager-ru)
-  - [Объекты](https://github.com/Hedgehogo/Interface_Engine/wiki/Объекты)
   - <details>
     <summary><a href="https://github.com/Hedgehogo/Interface_Engine/wiki/IObject-ru">IObject</a></summary>
             <ul>
