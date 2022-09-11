@@ -36,9 +36,9 @@
     <details open>
     <summary>Shopping list</summary>
 
-    * Vegetables
-    * Fruits
-    * Fish
+    - Vegetables
+    - Fruits
+    - Fish
 
     </details>
   - [Использование с YAML](https://github.com/Hedgehogo/Interface_Engine/wiki/Использование-с-YAML)
