@@ -33,14 +33,14 @@
     - Связанные переменные
       </p>
     </details>
-<details open>
-<summary>Shopping list</summary>
+    <details open>
+    <summary>Shopping list</summary>
 
-* Vegetables
-* Fruits
-* Fish
+    * Vegetables
+    * Fruits
+    * Fish
 
-</details>
+    </details>
   - [Использование с YAML](https://github.com/Hedgehogo/Interface_Engine/wiki/Использование-с-YAML)
 * Полезные материалы
   - [Диаграмма Наследования Классов](https://github.com/Hedgehogo/Interface_Engine/wiki/Диаграмма-Наследования-Классов)
