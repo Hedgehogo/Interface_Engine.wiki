@@ -21,8 +21,8 @@
 * Туториалы
   - [Установка](https://github.com/Hedgehogo/Interface_Engine/wiki/Установка)
   - [Использование](https://github.com/Hedgehogo/Interface_Engine/wiki/Использование)
-  <details>
-    <summary>Использование с YAML</summary><p>
+- <details>
+  <summary>Использование с YAML</summary><p>
     - [Введение](https://github.com/Hedgehogo/Interface_Engine/wiki/Использование-с-YAML)
     - Цвета
     - Вектора
@@ -30,7 +30,7 @@
     - Кнопки клавиатуры и мыши
     - Углы, стороны, расположения и раслоположения2
     - Связанные переменные
-  </p></details>
+</p></details>
   - [Использование с YAML](https://github.com/Hedgehogo/Interface_Engine/wiki/Использование-с-YAML)
 * Полезные материалы
   - [Диаграмма Наследования Классов](https://github.com/Hedgehogo/Interface_Engine/wiki/Диаграмма-Наследования-Классов)
