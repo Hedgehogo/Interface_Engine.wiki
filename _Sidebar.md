@@ -17,8 +17,6 @@
       </ul>
     </details>
 * Useful content
-    - [Colors]()
-    - [Vectors]()
   - [Class Inheritance Diagram](https://github.com/Hedgehogo/Interface_Engine/wiki/Class-Inheritance-Diagram)
 * Descriptions
   - [IDrawable](https://github.com/Hedgehogo/Interface_Engine/wiki/IDrawable)
