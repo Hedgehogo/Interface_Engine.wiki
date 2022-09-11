@@ -33,12 +33,16 @@
     - Связанные переменные
       </p>
     </details>
-    <details open>
-    <summary>Shopping list</summary>
+    <details>
+    <summary>Использование с YAML</summary>
 
-    - Vegetables
-    - Fruits
-    - Fish
+    - Введение
+    - Цвета
+    - Вектора
+    - Бинарные
+    - Кнопки клавиатуры и мыши
+    - Углы, стороны, расположения и раслоположения2
+    - Связанные переменные
 
     </details>
   - [Использование с YAML](https://github.com/Hedgehogo/Interface_Engine/wiki/Использование-с-YAML)
