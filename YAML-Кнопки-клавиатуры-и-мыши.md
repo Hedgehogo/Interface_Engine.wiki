@@ -129,7 +129,7 @@
     </ul>
   </details>
   
-- Клавиши
+- Клавиши (sf::Keyboard::Key)
 
   Пример:
   ```yaml
@@ -250,7 +250,7 @@
     </ul>
   </details>
 
-- Кнопки мыши
+- Кнопки мыши (sf::Mouse::Button)
 
   Пример:
   ```yaml
