@@ -8,12 +8,12 @@
   - <details>
     <summary><a href="https://github.com/Hedgehogo/Interface_Engine/wiki/Using-with-YAML">Using with YAML</a></summary>
       <ul>
-        <li><a href="">Colors</a></li>
-        <li><a href="">Vectors</a></li>
-        <li><a href="">Booleans</a></li>
-        <li><a href="">Keyboard and mouse buttons</a></li>
-        <li><a href="">Angles, sides and locations</a></li>
-        <li><a href="">Related variables</a></li>
+        <li><a href="https://github.com/Hedgehogo/Interface_Engine/wiki/YAML-Colors">Colors</a></li>
+        <li><a href="https://github.com/Hedgehogo/Interface_Engine/wiki/YAML-Vectors">Vectors</a></li>
+        <li><a href="https://github.com/Hedgehogo/Interface_Engine/wiki/YAML-Booleans">Booleans</a></li>
+        <li><a href="https://github.com/Hedgehogo/Interface_Engine/wiki/YAML-Keyboard-and-mouse-buttons">Keyboard and mouse buttons</a></li>
+        <li><a href="https://github.com/Hedgehogo/Interface_Engine/wiki/YAML-Angles,-sides-and-locations">Angles, sides and locations</a></li>
+        <li><a href="https://github.com/Hedgehogo/Interface_Engine/wiki/YAML-Related-variables">Related variables</a></li>
       </ul>
     </details>
 * Useful content
@@ -37,12 +37,12 @@
   - <details>
     <summary><a href="https://github.com/Hedgehogo/Interface_Engine/wiki/Использование-с-YAML">Использование с YAML</a></summary>
       <ul>
-        <li><a href="">Цвета</a></li>
-        <li><a href="">Вектора</a></li>
-        <li><a href="">Бинарные</a></li>
-        <li><a href="">Кнопки клавиатуры и мыши</a></li>
-        <li><a href="">Углы, стороны и раслоположения</a></li>
-        <li><a href="">Связанные переменные</a></li>
+        <li><a href="https://github.com/Hedgehogo/Interface_Engine/wiki/YAML-Цвета">Цвета</a></li>
+        <li><a href="https://github.com/Hedgehogo/Interface_Engine/wiki/YAML-Вектора">Вектора</a></li>
+        <li><a href="https://github.com/Hedgehogo/Interface_Engine/wiki/YAML-Бинарные">Бинарные</a></li>
+        <li><a href="https://github.com/Hedgehogo/Interface_Engine/wiki/YAML-Кнопки-клавиатуры-и-мыши">Кнопки клавиатуры и мыши</a></li>
+        <li><a href="https://github.com/Hedgehogo/Interface_Engine/wiki/YAML-Углы,-стороны-и-раслоположения">Углы, стороны и раслоположения</a></li>
+        <li><a href="https://github.com/Hedgehogo/Interface_Engine/wiki/YAML-Связанные-переменные">Связанные переменные</a></li>
       </ul>
     </details>
 * Полезные материалы
