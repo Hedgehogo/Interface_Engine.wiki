@@ -53,5 +53,38 @@
   - [IUpdatable](https://github.com/Hedgehogo/Interface_Engine/wiki/IUpdatable-ru)
     - [UpdateManager](https://github.com/Hedgehogo/Interface_Engine/wiki/UpdateManager-ru)
   - [Объекты](https://github.com/Hedgehogo/Interface_Engine/wiki/Объекты)
+  - <details>
+    <summary><a href="https://github.com/Hedgehogo/Interface_Engine/wiki/IObject-ru">IObject</a></summary>
+      <ul>
+          <li><a href="https://github.com/Hedgehogo/Interface_Engine/wiki/IUnscalable-ru">IUnscalable</a><ul>
+              <li><a href="https://github.com/Hedgehogo/Interface_Engine/wiki/IScalable-ru">IScalable</a><ul>
+                  <li><a href="https://github.com/Hedgehogo/Interface_Engine/wiki/Interface-ru">Interface</a></li>
+                  <li><a href="https://github.com/Hedgehogo/Interface_Engine/wiki/IScalable-Неинтерактивные">Неинтерактивные</a><ul>
+                      <li><a href="https://github.com/Hedgehogo/Interface_Engine/wiki/IScalable-Слои">Слои</a></li>
+                      <li><a href="https://github.com/Hedgehogo/Interface_Engine/wiki/IScalable-Интерактивные">Интерактивные</a></li>
+                  </ul>
+                  </li>
+                  <li>Interactive<ul>
+                      <li>Text</li>
+                  </ul>
+                  </li>
+                  <li>Layout<ul>
+                      <li>LayoutWithBackground</li>
+                      <li>LayoutWithObject</li>
+                      <li>LayoutWithTwoObjects</li>
+                      <li>LayoutWithObjectsArray</li>
+                  </ul>
+                  </li>
+                  <li>BasePanel<ul>
+                      <li>Panel</li>
+                      <li>ConstPanel</li>
+                  </ul>
+                  </li>
+              </ul>
+              </li>
+          </ul>
+          </li>
+      </ul>
+    </details>
   - [InteractionStack](https://github.com/Hedgehogo/Interface_Engine/wiki/InteractionStack-ru)
 </details>
