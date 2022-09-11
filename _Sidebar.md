@@ -23,7 +23,7 @@
   - [Использование](https://github.com/Hedgehogo/Interface_Engine/wiki/Использование)
 - <details>
   <summary>Использование с YAML</summary><p>
-    - [Введение](https://github.com/Hedgehogo/Interface_Engine/wiki/Использование-с-YAML)
+    - Введение
     - Цвета
     - Вектора
     - Бинарные
