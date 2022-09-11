@@ -23,15 +23,15 @@
   - [Использование](https://github.com/Hedgehogo/Interface_Engine/wiki/Использование)
   - 
     <details>
-    <summary>[Использование с YAML](https://github.com/Hedgehogo/Interface_Engine/wiki/Использование-с-YAML)</summary>
+    <summary><"https://github.com/Hedgehogo/Interface_Engine/wiki/Использование-с-YAML">Использование с YAML</a></summary>
 
     - [Введение](https://github.com/Hedgehogo/Interface_Engine/wiki/Использование-с-YAML)
-    - Цвета
-    - Вектора
-    - Бинарные
-    - Кнопки клавиатуры и мыши
-    - Углы, стороны, расположения и раслоположения2
-    - Связанные переменные
+    - [Цвета]()
+    - [Вектора]()
+    - [Бинарные]()
+    - [Кнопки клавиатуры и мыши]()
+    - [Углы, стороны, расположения и раслоположения]()
+    - [Связанные переменные]()
 
     </details>
   - [Использование с YAML](https://github.com/Hedgehogo/Interface_Engine/wiki/Использование-с-YAML)
