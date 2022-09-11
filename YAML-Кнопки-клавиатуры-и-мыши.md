@@ -117,11 +117,11 @@
       <li><code>back-space</code>   - \deprecated Используйте вместо него Backspace</li>
       <li><code>back-slash</code>   - \deprecated Используйте обратную косую черту.</li>
       <li><code>semi-colon</code>   - \deprecated Использовать вместо запятой точку с запятой</li>
-      <li><code>mouse-left</code>      - Левая кнопка мыши</li>
-      <li><code>mouse-right</code>     - Правая кнопка мыши</li>
-      <li><code>mouse-middle</code>    - Средняя кнопка мыши (колесико)</li>
-      <li><code>mouse-x-button1</code> - Первая дополнительная кнопка мыши</li>
-      <li><code>mouse-x-button2</code> - Вторая дополнительная кнопка мыши</li>
+      <li><code>mouse-left</code>        - Левая кнопка мыши</li>
+      <li><code>mouse-right</code>       - Правая кнопка мыши</li>
+      <li><code>mouse-middle</code>      - Средняя кнопка мыши (колесико)</li>
+      <li><code>mouse-x-button1</code>   - Первая дополнительная кнопка мыши</li>
+      <li><code>mouse-x-button2</code>   - Вторая дополнительная кнопка мыши</li>
       <li><code>mouse-wheel-up</code>    - Прокрутка колесико мыши вверх</li>
       <li><code>mouse-wheel-down</code>  - Прокрутка колесико мыши вниз</li>
       <li><code>mouse-wheel-left</code>  - Прокрутка колесика мыши влево</li>
@@ -267,9 +267,5 @@
       <li><code>mouse-middle</code>    - Средняя кнопка мыши (колесико)</li>
       <li><code>mouse-x-button1</code> - Первая дополнительная кнопка мыши</li>
       <li><code>mouse-x-button2</code> - Вторая дополнительная кнопка мыши</li>
-      <li><code>mouse-wheel-up</code>    - Прокрутка колесико мыши вверх</li>
-      <li><code>mouse-wheel-down</code>  - Прокрутка колесико мыши вниз</li>
-      <li><code>mouse-wheel-left</code>  - Прокрутка колесика мыши влево</li>
-      <li><code>mouse-wheel-right</code> - Прокрутка колесика мыши вправо</li>
     </ul>
   </details>
