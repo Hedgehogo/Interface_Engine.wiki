@@ -23,7 +23,7 @@
   - [Использование](https://github.com/Hedgehogo/Interface_Engine/wiki/Использование)
   - 
     <details>
-    <summary><"https://github.com/Hedgehogo/Interface_Engine/wiki/Использование-с-YAML">Использование с YAML</a></summary>
+    <summary><a ref="https://github.com/Hedgehogo/Interface_Engine/wiki/Использование-с-YAML">Использование с YAML</a></summary>
 
     - [Введение](https://github.com/Hedgehogo/Interface_Engine/wiki/Использование-с-YAML)
     - [Цвета]()
