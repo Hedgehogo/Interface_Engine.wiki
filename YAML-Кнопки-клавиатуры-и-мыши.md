@@ -254,18 +254,18 @@
 
   Пример:
   ```yaml
-  key: mouse-left #левая кнопка мыши
+  key: left #левая кнопка мыши
   #или
-  key: mouse-middle #средняя кнопка мыши (колесико)
+  key: middle #средняя кнопка мыши (колесико)
   ```
 
   <details>
     <summary>Полный список кнопок</summary>
     <ul>
-      <li><code>mouse-left</code>      - Левая кнопка мыши</li>
-      <li><code>mouse-right</code>     - Правая кнопка мыши</li>
-      <li><code>mouse-middle</code>    - Средняя кнопка мыши (колесико)</li>
-      <li><code>mouse-x-button1</code> - Первая дополнительная кнопка мыши</li>
-      <li><code>mouse-x-button2</code> - Вторая дополнительная кнопка мыши</li>
+      <li><code>left</code>      - Левая кнопка мыши</li>
+      <li><code>right</code>     - Правая кнопка мыши</li>
+      <li><code>middle</code>    - Средняя кнопка мыши (колесико)</li>
+      <li><code>x-button1</code> - Первая дополнительная кнопка мыши</li>
+      <li><code>x-button2</code> - Вторая дополнительная кнопка мыши</li>
     </ul>
   </details>
