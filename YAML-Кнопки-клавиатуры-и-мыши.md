@@ -123,8 +123,8 @@
       <tr><td><code>mouse-middle</code></td>      <td>Средняя кнопка мыши (колесико)</td></tr>
       <tr><td><code>mouse-x-button1</code></td>   <td>Первая дополнительная кнопка мыши</td></tr>
       <tr><td><code>mouse-x-button2</code></td>   <td>Вторая дополнительная кнопка мыши</td></tr>
-      <tr><td><code>mouse-wheel-up</code></td>    <td>Прокрутка колесико мыши вверх</td></tr>
-      <tr><td><code>mouse-wheel-down</code></td>  <td>Прокрутка колесико мыши вниз</td></tr>
+      <tr><td><code>mouse-wheel-up</code></td>    <td>Прокрутка колесика мыши вверх</td></tr>
+      <tr><td><code>mouse-wheel-down</code></td>  <td>Прокрутка колесика мыши вниз</td></tr>
       <tr><td><code>mouse-wheel-left</code></td>  <td>Прокрутка колесика мыши влево</td></tr>
       <tr><td><code>mouse-wheel-right</code></td> <td>Прокрутка колесика мыши вправо</td></tr>
     </table>
