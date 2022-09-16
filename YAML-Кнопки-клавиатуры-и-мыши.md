@@ -10,123 +10,124 @@
 
   <details>
     <summary>Полный список кнопок</summary>
-    <ul>
-      <li><code>unknown</code>      - Не обработанный ключ</li>
-      <li><code>a</code>            - Клавиша A</li>
-      <li><code>b</code>            - Клавиша B</li>
-      <li><code>c</code>            - Клавиша C</li>
-      <li><code>d</code>            - Клавиша D</li>
-      <li><code>e</code>            - Клавиша E</li>
-      <li><code>f</code>            - Клавиша F</li>
-      <li><code>g</code>            - Клавиша G</li>
-      <li><code>h</code>            - Клавиша H</li>
-      <li><code>i</code>            - Клавиша I</li>
-      <li><code>j</code>            - Клавиша J</li>
-      <li><code>k</code>            - Клавиша K</li>
-      <li><code>l</code>            - Клавиша L</li>
-      <li><code>m</code>            - Клавиша M</li>
-      <li><code>n</code>            - Клавиша N</li>
-      <li><code>o</code>            - Клавиша O</li>
-      <li><code>p</code>            - Клавиша P</li>
-      <li><code>q</code>            - Клавиша Q</li>
-      <li><code>r</code>            - Клавиша R</li>
-      <li><code>s</code>            - Клавиша S</li>
-      <li><code>t</code>            - Клавиша T</li>
-      <li><code>u</code>            - Клавиша U</li>
-      <li><code>v</code>            - Клавиша V</li>
-      <li><code>w</code>            - Клавиша W</li>
-      <li><code>x</code>            - Клавиша X</li>
-      <li><code>y</code>            - Клавиша Y</li>
-      <li><code>z</code>            - Клавиша Z</li>
-      <li><code>num0</code>         - Клавиша 0</li>
-      <li><code>num1</code>         - Клавиша 1</li>
-      <li><code>num2</code>         - Клавиша 2</li>
-      <li><code>num3</code>         - Клавиша 3</li>
-      <li><code>num4</code>         - Клавиша 4</li>
-      <li><code>num5</code>         - Клавиша 5</li>
-      <li><code>num6</code>         - Клавиша 6</li>
-      <li><code>num7</code>         - 7 клавиша</li>
-      <li><code>num8</code>         - 8 клавиша</li>
-      <li><code>num9</code>         - Клавиша 9</li>
-      <li><code>escape</code>       - Клавиша Escape</li>
-      <li><code>l-control</code>    - Левая клавиша управления</li>
-      <li><code>l-shift</code>      - Левая клавиша Shift</li>
-      <li><code>l-alt</code>        - Левая клавиша Alt</li>
-      <li><code>l-system</code>     - Левая клавиша для конкретной ОС: window (Windows и Linux), apple (MacOS X), ...</li>
-      <li><code>r-control</code>    - Правая клавиша Control</li>
-      <li><code>r-shift</code>      - Правая клавиша Shift</li>
-      <li><code>r-alt</code>        - Правая клавиша Alt</li>
-      <li><code>r-system</code>     - Правая клавиша для конкретной ОС: window (Windows и Linux), apple (MacOS X), ...</li>
-      <li><code>menu</code>         - Клавиша меню</li>
-      <li><code>l-bracket</code>    - Клавиша [</li>
-      <li><code>r-bracket</code>    - Клавиша ]</li>
-      <li><code>semicolon</code>    - Клавиша ;</li>
-      <li><code>comma</code>        - Клавиша ,</li>
-      <li><code>period</code>       - Клавиша .</li>
-      <li><code>quote</code>        - Клавиша '</li>
-      <li><code>slash</code>        - Клавиша /</li>
-      <li><code>backslash</code>    - Клавиша \</li>
-      <li><code>tilde</code>        - Клавиша ~</li>
-      <li><code>equal</code>        - Клавиша =</li>
-      <li><code>hyphen</code>       - Клавиша - (дефис)</li>
-      <li><code>space</code>        - Клавиша Space</li>
-      <li><code>enter</code>        - Клавиши Enter/Return</li>
-      <li><code>backspace</code>    - Клавиша Backspace</li>
-      <li><code>tab</code>          - Клавиша Tab</li>
-      <li><code>page-up</code>      - Клавиша PageUp</li>
-      <li><code>page-down</code>    - Клавиша PageDown</li>
-      <li><code>end</code>          - Клавиша End</li>
-      <li><code>home</code>         - Клавиша Home</li>
-      <li><code>insert</code>       - Клавиша Insert</li>
-      <li><code>del</code>          - Клавиша Delete</li>
-      <li><code>add</code>          - Клавиша +</li>
-      <li><code>subtract</code>     - Клавиша - (минус, обычно с numpad)</li>
-      <li><code>multiply</code>     - Клавиша *</li>
-      <li><code>divide</code>       - Клавиша /</li>
-      <li><code>left</code>         - Стрелка влево</li>
-      <li><code>right</code>        - Стрелка вправо</li>
-      <li><code>up</code>           - Стрелка вверх</li>
-      <li><code>down</code>         - Стрелка вниз</li>
-      <li><code>numpad0</code>      - Клавиша numpad 0</li>
-      <li><code>numpad1</code>      - Клавиша numpad 1</li>
-      <li><code>numpad2</code>      - Клавиша numpad 2</li>
-      <li><code>numpad3</code>      - Клавиша numpad 3</li>
-      <li><code>numpad4</code>      - Клавиша numpad 4</li>
-      <li><code>numpad5</code>      - Клавиша numpad 5</li>
-      <li><code>numpad6</code>      - Клавиша numpad 6</li>
-      <li><code>numpad7</code>      - Клавиша numpad 7</li>
-      <li><code>numpad8</code>      - Клавиша numpad 8</li>
-      <li><code>numpad9</code>      - Клавиша numpad 9</li>
-      <li><code>f1</code>           - Клавиша F1</li>
-      <li><code>f2</code>           - Клавиша F2</li>
-      <li><code>f3</code>           - Клавиша F3</li>
-      <li><code>f4</code>           - Клавиша F4</li>
-      <li><code>f5</code>           - Клавиша F5</li>
-      <li><code>f6</code>           - Клавиша F6</li>
-      <li><code>f7</code>           - Клавиша F7</li>
-      <li><code>f8</code>           - Клавиша F8</li>
-      <li><code>f9</code>           - Клавиша F9</li>
-      <li><code>f10</code>          - Клавиша F10</li>
-      <li><code>f11</code>          - Клавиша F11</li>
-      <li><code>f12</code>          - Клавиша F12</li>
-      <li><code>f13</code>          - Клавиша F13</li>
-      <li><code>f14</code>          - Клавиша F14</li>
-      <li><code>f15</code>          - Клавиша F15</li>
-      <li><code>pause</code>        - Клавиша Pause</li>
-      <li><code>dash</code>         - \deprecated Используйте вместо него <code>hyphen</code></li>
-      <li><code>back-space</code>   - \deprecated Используйте вместо него <code>backspace</code></li>
-      <li><code>back-slash</code>   - \deprecated Используйте вместо него <code>backslash</code></li>
-      <li><code>semi-colon</code>   - \deprecated Используйте вместо него <code>semicolon</code></li>
-      <li><code>mouse-left</code>        - Левая кнопка мыши</li>
-      <li><code>mouse-right</code>       - Правая кнопка мыши</li>
-      <li><code>mouse-middle</code>      - Средняя кнопка мыши (колесико)</li>
-      <li><code>mouse-x-button1</code>   - Первая дополнительная кнопка мыши</li>
-      <li><code>mouse-x-button2</code>   - Вторая дополнительная кнопка мыши</li>
-      <li><code>mouse-wheel-up</code>    - Прокрутка колесико мыши вверх</li>
-      <li><code>mouse-wheel-down</code>  - Прокрутка колесико мыши вниз</li>
-      <li><code>mouse-wheel-left</code>  - Прокрутка колесика мыши влево</li>
-      <li><code>mouse-wheel-right</code> - Прокрутка колесика мыши вправо</li>
-    </ul>
+    <table>
+      <tr><th>Ключ</th><th>Описание</th></tr>
+      <tr><td><code>unknown</code></td>      <td>Не обработанный ключ</td></tr>
+      <tr><td><code>a</code></td>            <td>Клавиша A</td></tr>
+      <tr><td><code>b</code></td>            <td>Клавиша B</td></tr>
+      <tr><td><code>c</code></td>            <td>Клавиша C</td></tr>
+      <tr><td><code>d</code></td>            <td>Клавиша D</td></tr>
+      <tr><td><code>e</code></td>            <td>Клавиша E</td></tr>
+      <tr><td><code>f</code></td>            <td>Клавиша F</td></tr>
+      <tr><td><code>g</code></td>            <td>Клавиша G</td></tr>
+      <tr><td><code>h</code></td>            <td>Клавиша H</td></tr>
+      <tr><td><code>i</code></td>            <td>Клавиша I</td></tr>
+      <tr><td><code>j</code></td>            <td>Клавиша J</td></tr>
+      <tr><td><code>k</code></td>            <td>Клавиша K</td></tr>
+      <tr><td><code>l</code></td>            <td>Клавиша L</td></tr>
+      <tr><td><code>m</code></td>            <td>Клавиша M</td></tr>
+      <tr><td><code>n</code></td>            <td>Клавиша N</td></tr>
+      <tr><td><code>o</code></td>            <td>Клавиша O</td></tr>
+      <tr><td><code>p</code></td>            <td>Клавиша P</td></tr>
+      <tr><td><code>q</code></td>            <td>Клавиша Q</td></tr>
+      <tr><td><code>r</code></td>            <td>Клавиша R</td></tr>
+      <tr><td><code>s</code></td>            <td>Клавиша S</td></tr>
+      <tr><td><code>t</code></td>            <td>Клавиша T</td></tr>
+      <tr><td><code>u</code></td>            <td>Клавиша U</td></tr>
+      <tr><td><code>v</code></td>            <td>Клавиша V</td></tr>
+      <tr><td><code>w</code></td>            <td>Клавиша W</td></tr>
+      <tr><td><code>x</code></td>            <td>Клавиша X</td></tr>
+      <tr><td><code>y</code></td>            <td>Клавиша Y</td></tr>
+      <tr><td><code>z</code></td>            <td>Клавиша Z</td></tr>
+      <tr><td><code>num0</code></td>         <td>Клавиша 0</td></tr>
+      <tr><td><code>num1</code></td>         <td>Клавиша 1</td></tr>
+      <tr><td><code>num2</code></td>         <td>Клавиша 2</td></tr>
+      <tr><td><code>num3</code></td>         <td>Клавиша 3</td></tr>
+      <tr><td><code>num4</code></td>         <td>Клавиша 4</td></tr>
+      <tr><td><code>num5</code></td>         <td>Клавиша 5</td></tr>
+      <tr><td><code>num6</code></td>         <td>Клавиша 6</td></tr>
+      <tr><td><code>num7</code></td>         <td>7 клавиша</td></tr>
+      <tr><td><code>num8</code></td>         <td>8 клавиша</td></tr>
+      <tr><td><code>num9</code></td>         <td>Клавиша 9</td></tr>
+      <tr><td><code>escape</code></td>       <td>Клавиша Escape</td></tr>
+      <tr><td><code>l-control</code></td>    <td>Левая клавиша управления</td></tr>
+      <tr><td><code>l-shift</code></td>      <td>Левая клавиша Shift</td></tr>
+      <tr><td><code>l-alt</code></td>        <td>Левая клавиша Alt</td></tr>
+      <tr><td><code>l-system</code></td>     <td>Левая клавиша для конкретной ОС: window (Windows и Linux), apple (MacOS X), ...</td></tr>
+      <tr><td><code>r-control</code></td>    <td>Правая клавиша Control</td></tr>
+      <tr><td><code>r-shift</code></td>      <td>Правая клавиша Shift</td></tr>
+      <tr><td><code>r-alt</code></td>        <td>Правая клавиша Alt</td></tr>
+      <tr><td><code>r-system</code></td>     <td>Правая клавиша для конкретной ОС: window (Windows и Linux), apple (MacOS X), ...</td></tr>
+      <tr><td><code>menu</code></td>         <td>Клавиша меню</td></tr>
+      <tr><td><code>l-bracket</code></td>    <td>Клавиша [</td></tr>
+      <tr><td><code>r-bracket</code></td>    <td>Клавиша ]</td></tr>
+      <tr><td><code>semicolon</code></td>    <td>Клавиша ;</td></tr>
+      <tr><td><code>comma</code></td>        <td>Клавиша ,</td></tr>
+      <tr><td><code>period</code></td>       <td>Клавиша .</td></tr>
+      <tr><td><code>quote</code></td>        <td>Клавиша '</td></tr>
+      <tr><td><code>slash</code></td>        <td>Клавиша /</td></tr>
+      <tr><td><code>backslash</code></td>    <td>Клавиша \</td></tr>
+      <tr><td><code>tilde</code></td>        <td>Клавиша ~</td></tr>
+      <tr><td><code>equal</code></td>        <td>Клавиша =</td></tr>
+      <tr><td><code>hyphen</code></td>       <td>Клавиша - (дефис)</td></tr>
+      <tr><td><code>space</code></td>        <td>Клавиша Space</td></tr>
+      <tr><td><code>enter</code></td>        <td>Клавиши Enter/Return</td></tr>
+      <tr><td><code>backspace</code></td>    <td>Клавиша Backspace</td></tr>
+      <tr><td><code>tab</code></td>          <td>Клавиша Tab</td></tr>
+      <tr><td><code>page-up</code></td>      <td>Клавиша PageUp</td></tr>
+      <tr><td><code>page-down</code></td>    <td>Клавиша PageDown</td></tr>
+      <tr><td><code>end</code></td>          <td>Клавиша End</td></tr>
+      <tr><td><code>home</code></td>         <td>Клавиша Home</td></tr>
+      <tr><td><code>insert</code></td>       <td>Клавиша Insert</td></tr>
+      <tr><td><code>del</code></td>          <td>Клавиша Delete</td></tr>
+      <tr><td><code>add</code></td>          <td>Клавиша +</td></tr>
+      <tr><td><code>subtract</code></td>     <td>Клавиша - (минус, обычно с numpad)</td></tr>
+      <tr><td><code>multiply</code></td>     <td>Клавиша *</td></tr>
+      <tr><td><code>divide</code></td>       <td>Клавиша /</td></tr>
+      <tr><td><code>left</code></td>         <td>Стрелка влево</td></tr>
+      <tr><td><code>right</code></td>        <td>Стрелка вправо</td></tr>
+      <tr><td><code>up</code></td>           <td>Стрелка вверх</td></tr>
+      <tr><td><code>down</code></td>         <td>Стрелка вниз</td></tr>
+      <tr><td><code>numpad0</code></td>      <td>Клавиша numpad 0</td></tr>
+      <tr><td><code>numpad1</code></td>      <td>Клавиша numpad 1</td></tr>
+      <tr><td><code>numpad2</code></td>      <td>Клавиша numpad 2</td></tr>
+      <tr><td><code>numpad3</code></td>      <td>Клавиша numpad 3</td></tr>
+      <tr><td><code>numpad4</code></td>      <td>Клавиша numpad 4</td></tr>
+      <tr><td><code>numpad5</code></td>      <td>Клавиша numpad 5</td></tr>
+      <tr><td><code>numpad6</code></td>      <td>Клавиша numpad 6</td></tr>
+      <tr><td><code>numpad7</code></td>      <td>Клавиша numpad 7</td></tr>
+      <tr><td><code>numpad8</code></td>      <td>Клавиша numpad 8</td></tr>
+      <tr><td><code>numpad9</code></td>      <td>Клавиша numpad 9</td></tr>
+      <tr><td><code>f1</code></td>           <td>Клавиша F1</td></tr>
+      <tr><td><code>f2</code></td>           <td>Клавиша F2</td></tr>
+      <tr><td><code>f3</code></td>           <td>Клавиша F3</td></tr>
+      <tr><td><code>f4</code></td>           <td>Клавиша F4</td></tr>
+      <tr><td><code>f5</code></td>           <td>Клавиша F5</td></tr>
+      <tr><td><code>f6</code></td>           <td>Клавиша F6</td></tr>
+      <tr><td><code>f7</code></td>           <td>Клавиша F7</td></tr>
+      <tr><td><code>f8</code></td>           <td>Клавиша F8</td></tr>
+      <tr><td><code>f9</code></td>           <td>Клавиша F9</td></tr>
+      <tr><td><code>f10</code></td>          <td>Клавиша F10</td></tr>
+      <tr><td><code>f11</code></td>          <td>Клавиша F11</td></tr>
+      <tr><td><code>f12</code></td>          <td>Клавиша F12</td></tr>
+      <tr><td><code>f13</code></td>          <td>Клавиша F13</td></tr>
+      <tr><td><code>f14</code></td>          <td>Клавиша F14</td></tr>
+      <tr><td><code>f15</code></td>          <td>Клавиша F15</td></tr>
+      <tr><td><code>pause</code></td>        <td>Клавиша Pause</td></tr>
+      <tr><td><code>dash</code></td>         <td>\deprecated Используйте вместо него <code>hyphen</code></td></tr>
+      <tr><td><code>back-space</code></td>   <td>\deprecated Используйте вместо него <code>backspace</code></td></tr>
+      <tr><td><code>back-slash</code></td>   <td>\deprecated Используйте вместо него <code>backslash</code></td></tr>
+      <tr><td><code>semi-colon</code></td>   <td>\deprecated Используйте вместо него <code>semicolon</code></td></tr>
+      <tr><td><code>mouse-left</code></td>        <td>Левая кнопка мыши</td></tr>
+      <tr><td><code>mouse-right</code></td>       <td>Правая кнопка мыши</td></tr>
+      <tr><td><code>mouse-middle</code></td>      <td>Средняя кнопка мыши (колесико)</td></tr>
+      <tr><td><code>mouse-x-button1</code></td>   <td>Первая дополнительная кнопка мыши</td></tr>
+      <tr><td><code>mouse-x-button2</code></td>   <td>Вторая дополнительная кнопка мыши</td></tr>
+      <tr><td><code>mouse-wheel-up</code></td>    <td>Прокрутка колесико мыши вверх</td></tr>
+      <tr><td><code>mouse-wheel-down</code></td>  <td>Прокрутка колесико мыши вниз</td></tr>
+      <tr><td><code>mouse-wheel-left</code></td>  <td>Прокрутка колесика мыши влево</td></tr>
+      <tr><td><code>mouse-wheel-right</code></td> <td>Прокрутка колесика мыши вправо</td></tr>
+    </table>
   </details>
   
 - Клавиши (sf::Keyboard::Key)
@@ -140,114 +141,115 @@
 
   <details>
     <summary>Полный список клавиш</summary>
-    <ul>
-      <li><code>unknown</code>      - Не обработанный ключ</li>
-      <li><code>a</code>            - Клавиша A</li>
-      <li><code>b</code>            - Клавиша B</li>
-      <li><code>c</code>            - Клавиша C</li>
-      <li><code>d</code>            - Клавиша D</li>
-      <li><code>e</code>            - Клавиша E</li>
-      <li><code>f</code>            - Клавиша F</li>
-      <li><code>g</code>            - Клавиша G</li>
-      <li><code>h</code>            - Клавиша H</li>
-      <li><code>i</code>            - Клавиша I</li>
-      <li><code>j</code>            - Клавиша J</li>
-      <li><code>k</code>            - Клавиша K</li>
-      <li><code>l</code>            - Клавиша L</li>
-      <li><code>m</code>            - Клавиша M</li>
-      <li><code>n</code>            - Клавиша N</li>
-      <li><code>o</code>            - Клавиша O</li>
-      <li><code>p</code>            - Клавиша P</li>
-      <li><code>q</code>            - Клавиша Q</li>
-      <li><code>r</code>            - Клавиша R</li>
-      <li><code>s</code>            - Клавиша S</li>
-      <li><code>t</code>            - Клавиша T</li>
-      <li><code>u</code>            - Клавиша U</li>
-      <li><code>v</code>            - Клавиша V</li>
-      <li><code>w</code>            - Клавиша W</li>
-      <li><code>x</code>            - Клавиша X</li>
-      <li><code>y</code>            - Клавиша Y</li>
-      <li><code>z</code>            - Клавиша Z</li>
-      <li><code>num0</code>         - Клавиша 0</li>
-      <li><code>num1</code>         - Клавиша 1</li>
-      <li><code>num2</code>         - Клавиша 2</li>
-      <li><code>num3</code>         - Клавиша 3</li>
-      <li><code>num4</code>         - Клавиша 4</li>
-      <li><code>num5</code>         - Клавиша 5</li>
-      <li><code>num6</code>         - Клавиша 6</li>
-      <li><code>num7</code>         - 7 клавиша</li>
-      <li><code>num8</code>         - 8 клавиша</li>
-      <li><code>num9</code>         - Клавиша 9</li>
-      <li><code>escape</code>       - Клавиша Escape</li>
-      <li><code>l-control</code>    - Левая клавиша управления</li>
-      <li><code>l-shift</code>      - Левая клавиша Shift</li>
-      <li><code>l-alt</code>        - Левая клавиша Alt</li>
-      <li><code>l-system</code>     - Левая клавиша для конкретной ОС: window (Windows и Linux), apple (MacOS X), ...</li>
-      <li><code>r-control</code>    - Правая клавиша Control</li>
-      <li><code>r-shift</code>      - Правая клавиша Shift</li>
-      <li><code>r-alt</code>        - Правая клавиша Alt</li>
-      <li><code>r-system</code>     - Правая клавиша для конкретной ОС: window (Windows и Linux), apple (MacOS X), ...</li>
-      <li><code>menu</code>         - Клавиша меню</li>
-      <li><code>l-bracket</code>    - Клавиша [</li>
-      <li><code>r-bracket</code>    - Клавиша ]</li>
-      <li><code>semicolon</code>    - Клавиша ;</li>
-      <li><code>comma</code>        - Клавиша ,</li>
-      <li><code>period</code>       - Клавиша .</li>
-      <li><code>quote</code>        - Клавиша '</li>
-      <li><code>slash</code>        - Клавиша /</li>
-      <li><code>backslash</code>    - Клавиша \</li>
-      <li><code>tilde</code>        - Клавиша ~</li>
-      <li><code>equal</code>        - Клавиша =</li>
-      <li><code>hyphen</code>       - Клавиша - (дефис)</li>
-      <li><code>space</code>        - Клавиша Space</li>
-      <li><code>enter</code>        - Клавиши Enter/Return</li>
-      <li><code>backspace</code>    - Клавиша Backspace</li>
-      <li><code>tab</code>          - Клавиша Tab</li>
-      <li><code>page-up</code>      - Клавиша PageUp</li>
-      <li><code>page-down</code>    - Клавиша PageDown</li>
-      <li><code>end</code>          - Клавиша End</li>
-      <li><code>home</code>         - Клавиша Home</li>
-      <li><code>insert</code>       - Клавиша Insert</li>
-      <li><code>del</code>          - Клавиша Delete</li>
-      <li><code>add</code>          - Клавиша +</li>
-      <li><code>subtract</code>     - Клавиша - (минус, обычно с numpad)</li>
-      <li><code>multiply</code>     - Клавиша *</li>
-      <li><code>divide</code>       - Клавиша /</li>
-      <li><code>left</code>         - Стрелка влево</li>
-      <li><code>right</code>        - Стрелка вправо</li>
-      <li><code>up</code>           - Стрелка вверх</li>
-      <li><code>down</code>         - Стрелка вниз</li>
-      <li><code>numpad0</code>      - Клавиша numpad 0</li>
-      <li><code>numpad1</code>      - Клавиша numpad 1</li>
-      <li><code>numpad2</code>      - Клавиша numpad 2</li>
-      <li><code>numpad3</code>      - Клавиша numpad 3</li>
-      <li><code>numpad4</code>      - Клавиша numpad 4</li>
-      <li><code>numpad5</code>      - Клавиша numpad 5</li>
-      <li><code>numpad6</code>      - Клавиша numpad 6</li>
-      <li><code>numpad7</code>      - Клавиша numpad 7</li>
-      <li><code>numpad8</code>      - Клавиша numpad 8</li>
-      <li><code>numpad9</code>      - Клавиша numpad 9</li>
-      <li><code>f1</code>           - Клавиша F1</li>
-      <li><code>f2</code>           - Клавиша F2</li>
-      <li><code>f3</code>           - Клавиша F3</li>
-      <li><code>f4</code>           - Клавиша F4</li>
-      <li><code>f5</code>           - Клавиша F5</li>
-      <li><code>f6</code>           - Клавиша F6</li>
-      <li><code>f7</code>           - Клавиша F7</li>
-      <li><code>f8</code>           - Клавиша F8</li>
-      <li><code>f9</code>           - Клавиша F9</li>
-      <li><code>f10</code>          - Клавиша F10</li>
-      <li><code>f11</code>          - Клавиша F11</li>
-      <li><code>f12</code>          - Клавиша F12</li>
-      <li><code>f13</code>          - Клавиша F13</li>
-      <li><code>f14</code>          - Клавиша F14</li>
-      <li><code>f15</code>          - Клавиша F15</li>
-      <li><code>pause</code>        - Клавиша Pause</li>
-      <li><code>dash</code>         - \deprecated Используйте вместо него <code>hyphen</code></li>
-      <li><code>back-space</code>   - \deprecated Используйте вместо него <code>backspace</code></li>
-      <li><code>back-slash</code>   - \deprecated Используйте вместо него <code>backslash</code></li>
-      <li><code>semi-colon</code>   - \deprecated Используйте вместо него <code>semicolon</code></li>
-    </ul>
+    <table>
+      <tr><th>Ключ</th><th>Описание</th></tr>
+      <tr><td><code>unknown</code></td>      <td>Не обработанный ключ</td></tr>
+      <tr><td><code>a</code></td>            <td>Клавиша A</td></tr>
+      <tr><td><code>b</code></td>            <td>Клавиша B</td></tr>
+      <tr><td><code>c</code></td>            <td>Клавиша C</td></tr>
+      <tr><td><code>d</code></td>            <td>Клавиша D</td></tr>
+      <tr><td><code>e</code></td>            <td>Клавиша E</td></tr>
+      <tr><td><code>f</code></td>            <td>Клавиша F</td></tr>
+      <tr><td><code>g</code></td>            <td>Клавиша G</td></tr>
+      <tr><td><code>h</code></td>            <td>Клавиша H</td></tr>
+      <tr><td><code>i</code></td>            <td>Клавиша I</td></tr>
+      <tr><td><code>j</code></td>            <td>Клавиша J</td></tr>
+      <tr><td><code>k</code></td>            <td>Клавиша K</td></tr>
+      <tr><td><code>l</code></td>            <td>Клавиша L</td></tr>
+      <tr><td><code>m</code></td>            <td>Клавиша M</td></tr>
+      <tr><td><code>n</code></td>            <td>Клавиша N</td></tr>
+      <tr><td><code>o</code></td>            <td>Клавиша O</td></tr>
+      <tr><td><code>p</code></td>            <td>Клавиша P</td></tr>
+      <tr><td><code>q</code></td>            <td>Клавиша Q</td></tr>
+      <tr><td><code>r</code></td>            <td>Клавиша R</td></tr>
+      <tr><td><code>s</code></td>            <td>Клавиша S</td></tr>
+      <tr><td><code>t</code></td>            <td>Клавиша T</td></tr>
+      <tr><td><code>u</code></td>            <td>Клавиша U</td></tr>
+      <tr><td><code>v</code></td>            <td>Клавиша V</td></tr>
+      <tr><td><code>w</code></td>            <td>Клавиша W</td></tr>
+      <tr><td><code>x</code></td>            <td>Клавиша X</td></tr>
+      <tr><td><code>y</code></td>            <td>Клавиша Y</td></tr>
+      <tr><td><code>z</code></td>            <td>Клавиша Z</td></tr>
+      <tr><td><code>num0</code></td>         <td>Клавиша 0</td></tr>
+      <tr><td><code>num1</code></td>         <td>Клавиша 1</td></tr>
+      <tr><td><code>num2</code></td>         <td>Клавиша 2</td></tr>
+      <tr><td><code>num3</code></td>         <td>Клавиша 3</td></tr>
+      <tr><td><code>num4</code></td>         <td>Клавиша 4</td></tr>
+      <tr><td><code>num5</code></td>         <td>Клавиша 5</td></tr>
+      <tr><td><code>num6</code></td>         <td>Клавиша 6</td></tr>
+      <tr><td><code>num7</code></td>         <td>7 клавиша</td></tr>
+      <tr><td><code>num8</code></td>         <td>8 клавиша</td></tr>
+      <tr><td><code>num9</code></td>         <td>Клавиша 9</td></tr>
+      <tr><td><code>escape</code></td>       <td>Клавиша Escape</td></tr>
+      <tr><td><code>l-control</code></td>    <td>Левая клавиша управления</td></tr>
+      <tr><td><code>l-shift</code></td>      <td>Левая клавиша Shift</td></tr>
+      <tr><td><code>l-alt</code></td>        <td>Левая клавиша Alt</td></tr>
+      <tr><td><code>l-system</code></td>     <td>Левая клавиша для конкретной ОС: window (Windows и Linux), apple (MacOS X), ...</td></tr>
+      <tr><td><code>r-control</code></td>    <td>Правая клавиша Control</td></tr>
+      <tr><td><code>r-shift</code></td>      <td>Правая клавиша Shift</td></tr>
+      <tr><td><code>r-alt</code></td>        <td>Правая клавиша Alt</td></tr>
+      <tr><td><code>r-system</code></td>     <td>Правая клавиша для конкретной ОС: window (Windows и Linux), apple (MacOS X), ...</td></tr>
+      <tr><td><code>menu</code></td>         <td>Клавиша меню</td></tr>
+      <tr><td><code>l-bracket</code></td>    <td>Клавиша [</td></tr>
+      <tr><td><code>r-bracket</code></td>    <td>Клавиша ]</td></tr>
+      <tr><td><code>semicolon</code></td>    <td>Клавиша ;</td></tr>
+      <tr><td><code>comma</code></td>        <td>Клавиша ,</td></tr>
+      <tr><td><code>period</code></td>       <td>Клавиша .</td></tr>
+      <tr><td><code>quote</code></td>        <td>Клавиша '</td></tr>
+      <tr><td><code>slash</code></td>        <td>Клавиша /</td></tr>
+      <tr><td><code>backslash</code></td>    <td>Клавиша \</td></tr>
+      <tr><td><code>tilde</code></td>        <td>Клавиша ~</td></tr>
+      <tr><td><code>equal</code></td>        <td>Клавиша =</td></tr>
+      <tr><td><code>hyphen</code></td>       <td>Клавиша - (дефис)</td></tr>
+      <tr><td><code>space</code></td>        <td>Клавиша Space</td></tr>
+      <tr><td><code>enter</code></td>        <td>Клавиши Enter/Return</td></tr>
+      <tr><td><code>backspace</code></td>    <td>Клавиша Backspace</td></tr>
+      <tr><td><code>tab</code></td>          <td>Клавиша Tab</td></tr>
+      <tr><td><code>page-up</code></td>      <td>Клавиша PageUp</td></tr>
+      <tr><td><code>page-down</code></td>    <td>Клавиша PageDown</td></tr>
+      <tr><td><code>end</code></td>          <td>Клавиша End</td></tr>
+      <tr><td><code>home</code></td>         <td>Клавиша Home</td></tr>
+      <tr><td><code>insert</code></td>       <td>Клавиша Insert</td></tr>
+      <tr><td><code>del</code></td>          <td>Клавиша Delete</td></tr>
+      <tr><td><code>add</code></td>          <td>Клавиша +</td></tr>
+      <tr><td><code>subtract</code></td>     <td>Клавиша - (минус, обычно с numpad)</td></tr>
+      <tr><td><code>multiply</code></td>     <td>Клавиша *</td></tr>
+      <tr><td><code>divide</code></td>       <td>Клавиша /</td></tr>
+      <tr><td><code>left</code></td>         <td>Стрелка влево</td></tr>
+      <tr><td><code>right</code></td>        <td>Стрелка вправо</td></tr>
+      <tr><td><code>up</code></td>           <td>Стрелка вверх</td></tr>
+      <tr><td><code>down</code></td>         <td>Стрелка вниз</td></tr>
+      <tr><td><code>numpad0</code></td>      <td>Клавиша numpad 0</td></tr>
+      <tr><td><code>numpad1</code></td>      <td>Клавиша numpad 1</td></tr>
+      <tr><td><code>numpad2</code></td>      <td>Клавиша numpad 2</td></tr>
+      <tr><td><code>numpad3</code></td>      <td>Клавиша numpad 3</td></tr>
+      <tr><td><code>numpad4</code></td>      <td>Клавиша numpad 4</td></tr>
+      <tr><td><code>numpad5</code></td>      <td>Клавиша numpad 5</td></tr>
+      <tr><td><code>numpad6</code></td>      <td>Клавиша numpad 6</td></tr>
+      <tr><td><code>numpad7</code></td>      <td>Клавиша numpad 7</td></tr>
+      <tr><td><code>numpad8</code></td>      <td>Клавиша numpad 8</td></tr>
+      <tr><td><code>numpad9</code></td>      <td>Клавиша numpad 9</td></tr>
+      <tr><td><code>f1</code></td>           <td>Клавиша F1</td></tr>
+      <tr><td><code>f2</code></td>           <td>Клавиша F2</td></tr>
+      <tr><td><code>f3</code></td>           <td>Клавиша F3</td></tr>
+      <tr><td><code>f4</code></td>           <td>Клавиша F4</td></tr>
+      <tr><td><code>f5</code></td>           <td>Клавиша F5</td></tr>
+      <tr><td><code>f6</code></td>           <td>Клавиша F6</td></tr>
+      <tr><td><code>f7</code></td>           <td>Клавиша F7</td></tr>
+      <tr><td><code>f8</code></td>           <td>Клавиша F8</td></tr>
+      <tr><td><code>f9</code></td>           <td>Клавиша F9</td></tr>
+      <tr><td><code>f10</code></td>          <td>Клавиша F10</td></tr>
+      <tr><td><code>f11</code></td>          <td>Клавиша F11</td></tr>
+      <tr><td><code>f12</code></td>          <td>Клавиша F12</td></tr>
+      <tr><td><code>f13</code></td>          <td>Клавиша F13</td></tr>
+      <tr><td><code>f14</code></td>          <td>Клавиша F14</td></tr>
+      <tr><td><code>f15</code></td>          <td>Клавиша F15</td></tr>
+      <tr><td><code>pause</code></td>        <td>Клавиша Pause</td></tr>
+      <tr><td><code>dash</code></td>         <td>\deprecated Используйте вместо него <code>hyphen</code></td></tr>
+      <tr><td><code>back-space</code></td>   <td>\deprecated Используйте вместо него <code>backspace</code></td></tr>
+      <tr><td><code>back-slash</code></td>   <td>\deprecated Используйте вместо него <code>backslash</code></td></tr>
+      <tr><td><code>semi-colon</code></td>   <td>\deprecated Используйте вместо него <code>semicolon</code></td></tr>
+    </table>
   </details>
 
 - Кнопки мыши (sf::Mouse::Button)
@@ -261,11 +263,11 @@
 
   <details>
     <summary>Полный список кнопок</summary>
-    <ul>
-      <li><code>left</code>      - Левая кнопка мыши</li>
-      <li><code>right</code>     - Правая кнопка мыши</li>
-      <li><code>middle</code>    - Средняя кнопка мыши (колесико)</li>
-      <li><code>x-button1</code> - Первая дополнительная кнопка мыши</li>
-      <li><code>x-button2</code> - Вторая дополнительная кнопка мыши</li>
-    </ul>
+    <table>
+      <tr><td><code>left</code></td>        <td>Левая кнопка мыши</td></tr>
+      <tr><td><code>right</code></td>       <td>Правая кнопка мыши</td></tr>
+      <tr><td><code>middle</code></td>      <td>Средняя кнопка мыши (колесико)</td></tr>
+      <tr><td><code>x-button1</code></td>   <td>Первая дополнительная кнопка мыши</td></tr>
+      <tr><td><code>x-button2</code></td>   <td>Вторая дополнительная кнопка мыши</td></tr>
+    </table>
   </details>
