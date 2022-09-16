@@ -46,8 +46,8 @@
       <tr><td><code>num4</code></td>         <td>Клавиша 4</td></tr>
       <tr><td><code>num5</code></td>         <td>Клавиша 5</td></tr>
       <tr><td><code>num6</code></td>         <td>Клавиша 6</td></tr>
-      <tr><td><code>num7</code></td>         <td>7 клавиша</td></tr>
-      <tr><td><code>num8</code></td>         <td>8 клавиша</td></tr>
+      <tr><td><code>num7</code></td>         <td>Клавиша 7</td></tr>
+      <tr><td><code>num8</code></td>         <td>Клавиша 8</td></tr>
       <tr><td><code>num9</code></td>         <td>Клавиша 9</td></tr>
       <tr><td><code>escape</code></td>       <td>Клавиша Escape</td></tr>
       <tr><td><code>l-control</code></td>    <td>Левая клавиша управления</td></tr>
@@ -177,8 +177,8 @@
       <tr><td><code>num4</code></td>         <td>Клавиша 4</td></tr>
       <tr><td><code>num5</code></td>         <td>Клавиша 5</td></tr>
       <tr><td><code>num6</code></td>         <td>Клавиша 6</td></tr>
-      <tr><td><code>num7</code></td>         <td>7 клавиша</td></tr>
-      <tr><td><code>num8</code></td>         <td>8 клавиша</td></tr>
+      <tr><td><code>num7</code></td>         <td>Клавиша 7</td></tr>
+      <tr><td><code>num8</code></td>         <td>Клавиша 8</td></tr>
       <tr><td><code>num9</code></td>         <td>Клавиша 9</td></tr>
       <tr><td><code>escape</code></td>       <td>Клавиша Escape</td></tr>
       <tr><td><code>l-control</code></td>    <td>Левая клавиша управления</td></tr>
