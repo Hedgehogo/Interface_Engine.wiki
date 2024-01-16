@@ -1,9 +1,0 @@
-### RU
-- Interactive_Simple
-  - Button
-    - ButtonWithIndex
-    - ButtonWithPanel
-  - BaseSlider
-    - Slider
-    - ConstSlider
-  - Switch
